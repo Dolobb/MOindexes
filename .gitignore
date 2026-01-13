@@ -1,4 +1,4 @@
-.env
-*.log
+.postman
+postman
 node_modules/
 postman/*secret*
